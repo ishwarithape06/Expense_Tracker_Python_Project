@@ -1,0 +1,50 @@
+# Python Project Statement
+
+# Daily & Monthly Expense Tracker System
+
+## Problem Statement
+
+Managing daily and monthly expenses manually can be difficult and time-consuming. People often forget where their money is spent, which can lead to overspending and poor financial planning. There is a need for a simple system that helps users record, organize, and analyze their expenses efficiently.
+
+The **Daily & Monthly Expense Tracker System** is a Python-based application designed to help users manage their personal expenses in an organized way. The system allows users to add, update, delete, search, and view expense records. It also provides features such as monthly expense calculation, category-wise expense tracking, highest expense detection, and budget monitoring.
+
+The application stores expense data permanently using file handling, enabling users to maintain records even after closing the program.
+
+---
+
+# Main Features
+
+✅ Add new expenses
+✅ View all expense records
+✅ Update expense details
+✅ Delete expenses
+✅ Search expenses by title or category
+✅ Show today’s expenses
+✅ Calculate monthly expenses
+✅ Display category-wise expenses
+✅ Show total expenses
+✅ Find highest expense
+✅ Budget checking and remaining balance
+✅ Generate expense summary report
+✅ Save data using file handling (JSON)
+
+---
+
+# Concepts Used
+
+* Python Functions
+* Modules
+* Classes & Objects
+* File Handling
+* JSON
+* Date and Time Module
+* Lists / Dictionaries
+* Conditional Statements
+* Loops
+* Lambda Function
+
+---
+
+# Objective
+
+The objective of this project is to help users monitor and manage their financial expenses efficiently. The system provides a simple and organized way to track spending habits, control budgets, and improve personal financial management using Python programming concepts.
